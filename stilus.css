@@ -28,13 +28,13 @@ h1 {
     font-size: 30pt;
 }
 
-.kartyak {
+.autok {
     display: grid;
     grid-template-columns: 1fr;
     margin: 10px;
 }
 
-.kartya {
+.auto {
     border: 1px solid var(--keret-szurke);
     border-radius: 5px;
     padding: 5px;
