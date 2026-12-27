@@ -64,4 +64,6 @@ aside {
 
 footer {
     grid-area: f;
+    color: var(--zold);
+    text-align: center;
 }
