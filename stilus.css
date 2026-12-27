@@ -1,6 +1,6 @@
 :root {
     --zold: #159676;
-    --keret-szurke: rgb(182, 182, 182);
+    --keret-szurke: rgb(214, 214, 214);
 }
 
 body {
@@ -26,6 +26,18 @@ h1 {
     color: var(--zold);
     margin: 10px;
     font-size: 30pt;
+}
+
+.kartyak {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 10px;
+}
+
+.kartya {
+    border: 1px solid var(--keret-szurke);
+    border-radius: 5px;
+    padding: 5px;
 }
 
 header {
