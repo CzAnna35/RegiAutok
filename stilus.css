@@ -1,7 +1,7 @@
 :root {
     --zold: #159676;
     --keret-szurke: rgb(175, 175, 175);
-    --hatter-szurke: rgb(224, 224, 224);
+    --hatter-szurke: rgb(231, 231, 231);
 }
 
 body {
@@ -33,6 +33,34 @@ h1 {
     margin: 10px;
     font-size: 30pt;
     font-weight: bolder;
+}
+
+table {
+    width: 95%;
+    margin: 10px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+}
+
+tr {
+    height: 35pt;
+    text-align: left;
+    border-bottom: 1px solid var(--keret-szurke);
+}
+
+tr:nth-child(even) {
+    background-color: var(--hatter-szurke);
+}
+
+tr:first-child {
+    border-bottom: 2px solid black;
+}
+
+tr:last-child {
+    border-bottom: 2px solid var(--keret-szurke);
 }
 
 .feltalalok {
