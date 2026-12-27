@@ -145,3 +145,33 @@ footer {
     color: var(--zold);
     text-align: center;
 }
+
+@media screen and (max-width: 1000px) {
+    main {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "h h"
+            "n n"
+            "ar ar"
+            "as as"
+            "f f";
+    }
+}
+
+@media screen and (max-width: 600px) {
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "h"
+            "n"
+            "ar"
+            "as"
+            "f";
+    }
+    nav ul{
+        grid-template-columns: max-content;
+    }
+    .feltalalok {
+        grid-template-columns: 1fr;
+    }
+}
