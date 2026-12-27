@@ -21,6 +21,12 @@ img {
     width: 100%;
 }
 
+h1 {
+    color: var(--zold);
+    margin: 10px;
+    font-size: 30pt;
+}
+
 header {
     grid-area: h;
 }
