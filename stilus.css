@@ -1,16 +1,21 @@
 :root {
     --zold: #159676;
-    --keret-szurke: rgb(214, 214, 214);
+    --keret-szurke: rgb(175, 175, 175);
+    --hatter-szurke: rgb(224, 224, 224);
 }
 
 body {
     max-width: 1200px;
     margin: auto;
     font-family: Roboto, sans-serif;
+    p {
+        font-size: 13pt;
+    }
 }
 
 main {
     display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     grid-template-areas:
         "h h h"
         "n n n"
@@ -26,6 +31,38 @@ h1 {
     color: var(--zold);
     margin: 10px;
     font-size: 30pt;
+    font-weight: bolder;
+}
+
+.feltalalok {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 10px;
+}
+
+.feltalalo {
+    margin: 0px 5px 0px 5px;
+    border: 1px solid var(--keret-szurke);
+    border-radius: 5px;
+    h2 {
+        font-size: 15pt;
+        color: var(--zold);
+        width: auto;
+        background-color: var(--hatter-szurke);
+        border-bottom: 1px solid var(--keret-szurke);
+        padding: 10px;
+        margin: 0px;
+    }
+    img {
+        padding: 5px;
+        border: 1px solid var(--keret-szurke);
+        border-radius: 5px;
+    }
+    p {
+        margin: 20px;
+        text-align: left;
+        line-height: 20pt;
+    }
 }
 
 .autok {
