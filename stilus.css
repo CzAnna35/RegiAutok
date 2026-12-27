@@ -1,0 +1,61 @@
+:root {
+    --zold: #159676;
+}
+
+body {
+    max-width: 1200px;
+    margin: auto;
+    font-family: Roboto, sans-serif;
+}
+
+main {
+    display: grid;
+    grid-template-areas:
+        "h h h"
+        "n n n"
+        "ar ar as"
+        "f f f";
+}
+
+img {
+    width: 100%;
+}
+
+header {
+    grid-area: h;
+}
+
+nav {
+    grid-area: n;
+    ul {
+        display: grid;
+        grid-template-columns: max-content max-content max-content;
+        list-style: none;
+        background-color: var(--zold);
+        padding: 20px;
+        font-size: 13pt;
+        margin: 0px;
+        li {
+            margin: 7px;
+        }
+        a {
+            text-decoration: none;
+            color: white;
+        }
+        a:hover {
+            color: #062920;
+        }
+    }
+}
+
+article {
+    grid-area: ar;
+}
+
+aside {
+    grid-area: as;
+}
+
+footer {
+    grid-area: f;
+}
